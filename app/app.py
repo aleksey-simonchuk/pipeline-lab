@@ -17,3 +17,4 @@ def health():
     return jsonify(status="ok")
 
 # go release 1.0.0
+# go release 1.0.1
